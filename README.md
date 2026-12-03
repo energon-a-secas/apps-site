@@ -30,9 +30,9 @@ Neorgon's apps for iPhone and Android, with their help and privacy pages
 
 ## Overview
 
-The catalog of the apps Neorgon makes: Pittari, Naninani and Enerbot Doll on the
-App Store, and Kurukuru, HeadPain, Amigos de Enerbot and Celular Listo coming
-soon. Each app gets a band in its own hue with its icon, its promise, its
+The catalog of the apps Neorgon makes: Pittari, Naninani, Enerbot Doll and
+Pashari on the App Store, Celular Listo on Google Play, and Kurukuru, HeadPain
+and Amigos de Enerbot coming soon. Each app gets a band in its own hue with its icon, its promise, its
 category, a way to get it (the App Store, its web version, or a note to be
 told when it ships) and its screenshots, plus links to its help and privacy
 policy. An app with a site of its own keeps those pages there (Naninani on
@@ -51,7 +51,7 @@ in each app's own repo.
 
 - **One band per app** -- icon, promise, category, platform and traits, one action, help and privacy links, and a stage of screenshots that scrolls sideways
 - **Built from data** -- `tools/build-catalog.py` writes the catalog, its JSON-LD, the 404 page's app list, `css/apps.css`, `llms.txt` and `sitemap.xml` from `data/apps.json`; `--check` fails when a committed output differs
-- **Help and privacy pages** -- `/pittari/`, `/headpain/`, `/enerbot-doll/`, `/celular-listo/` (English under `en/`) and `/amigos/`, each with `privacy/`, in the app's language, with a crumb back to the catalog and the family shelf at the foot
+- **Help and privacy pages** -- `/pittari/`, `/headpain/`, `/enerbot-doll/`, `/pashari/` (Spanish under `es/`), `/celular-listo/` (English under `en/`) and `/amigos/`, each with `privacy/`, in the app's language, with a crumb back to the catalog and the family shelf at the foot
 - **No script on the app pages** -- the kits' header and footer styles with static markup and a CSP that allows only this site and the CDN stylesheet, so a policy page sends nothing anywhere
 - **Drafts stay the app's** -- `tools/import-pages.py` wraps an app session's drafted pages in this site's shell without touching their words
 

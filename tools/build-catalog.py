@@ -114,11 +114,16 @@ def chips(data, app):
     return f'<p class="band__category">{link}</p><p class="band__facts">{facts}</p>'
 
 
+def store_name(name):
+    """'el App Store' takes the article in Spanish; 'Google Play' does not."""
+    return f'el {esc(name)}' if name == 'App Store' else esc(name)
+
+
 def action(app):
     """One primary action: the store, the web version, or a note to be told."""
     if app['status'] == 'available' and app.get('store'):
         return (f'<a class="cta" href="{app["store"]["url"]}" rel="noreferrer">'
-                f'Descargar en el {esc(app["store"]["name"])}</a>')
+                f'Descargar en {store_name(app["store"]["name"])}</a>')
     if app.get('web'):
         return f'<a class="cta" href="{app["web"]}" rel="noreferrer">Úsala en la web{EXTERNAL_ARROW}</a>'
     if app.get('contact'):

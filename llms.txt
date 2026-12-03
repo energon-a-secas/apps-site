@@ -4,7 +4,7 @@
 > Cada app tiene su ayuda y su política de privacidad; las de Naninani y Kurukuru
 > están en sus propios sitios.
 
-## En el App Store
+## Disponibles
 
 - Pittari: Cada entrada, justo a la medida.
   iPhone · Día a día · Widgets · Sin cuenta · Sin publicidad
@@ -21,6 +21,20 @@
   App Store: https://apps.apple.com/app/id6832789744
   Ayuda: https://apps.neorgon.com/enerbot-doll/
   Privacidad: https://apps.neorgon.com/enerbot-doll/privacy/
+- Pashari: Un escáner que entiende lo que escaneas, sin salir de tu iPhone.
+  iPhone · Día a día · Sin cuenta · Sin publicidad · Sin suscripción
+  App Store: https://apps.apple.com/app/id6841543070
+  Ayuda (en inglés): https://apps.neorgon.com/pashari/
+  Ayuda: https://apps.neorgon.com/pashari/es/
+  Privacidad (en inglés): https://apps.neorgon.com/pashari/privacy/
+  Privacidad: https://apps.neorgon.com/pashari/es/privacy/
+- Celular Listo: Una lista para dejar el teléfono como lo necesita quien lo usa.
+  Android · Día a día · Sin cuenta · Sin conexión
+  Google Play: https://play.google.com/store/apps/details?id=com.neorgon.phonecheck
+  Ayuda: https://apps.neorgon.com/celular-listo/
+  Ayuda (en inglés): https://apps.neorgon.com/celular-listo/en/
+  Privacidad: https://apps.neorgon.com/celular-listo/privacy/
+  Privacidad (en inglés): https://apps.neorgon.com/celular-listo/en/privacy/
 
 ## Próximamente
 
@@ -34,22 +48,10 @@
   En la web: https://headpain.neorgon.com/
   Ayuda (en inglés): https://apps.neorgon.com/headpain/
   Privacidad (en inglés): https://apps.neorgon.com/headpain/privacy/
-- Pashari: Un escáner que entiende lo que escaneas, sin salir de tu iPhone.
-  Próximamente · iPhone · Día a día · Sin cuenta · Sin publicidad · Sin suscripción
-  Ayuda (en inglés): https://apps.neorgon.com/pashari/
-  Ayuda: https://apps.neorgon.com/pashari/es/
-  Privacidad (en inglés): https://apps.neorgon.com/pashari/privacy/
-  Privacidad: https://apps.neorgon.com/pashari/es/privacy/
 - Amigos de Enerbot: La comunidad Energon en tu bolsillo.
   Próximamente · iPhone · Comunidad · Con cuenta Neorgon · Sin publicidad
   Ayuda: https://apps.neorgon.com/amigos/
   Privacidad: https://apps.neorgon.com/amigos/privacy/
-- Celular Listo: Una lista para dejar el teléfono como lo necesita quien lo usa.
-  Próximamente · Android · Día a día · Sin cuenta · Sin conexión
-  Ayuda: https://apps.neorgon.com/celular-listo/
-  Ayuda (en inglés): https://apps.neorgon.com/celular-listo/en/
-  Privacidad: https://apps.neorgon.com/celular-listo/privacy/
-  Privacidad (en inglés): https://apps.neorgon.com/celular-listo/en/privacy/
 
 ## Notas
 
