@@ -34,6 +34,12 @@
   En la web: https://headpain.neorgon.com/
   Ayuda (en inglés): https://apps.neorgon.com/headpain/
   Privacidad (en inglés): https://apps.neorgon.com/headpain/privacy/
+- Pashari: Un escáner que entiende lo que escaneas, sin salir de tu iPhone.
+  Próximamente · iPhone · Día a día · Sin cuenta · Sin publicidad · Sin suscripción
+  Ayuda (en inglés): https://apps.neorgon.com/pashari/
+  Ayuda: https://apps.neorgon.com/pashari/es/
+  Privacidad (en inglés): https://apps.neorgon.com/pashari/privacy/
+  Privacidad: https://apps.neorgon.com/pashari/es/privacy/
 - Amigos de Enerbot: La comunidad Energon en tu bolsillo.
   Próximamente · iPhone · Comunidad · Con cuenta Neorgon · Sin publicidad
   Ayuda: https://apps.neorgon.com/amigos/

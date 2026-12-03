@@ -77,6 +77,8 @@ DATES = {
 APPS = {
     'pittari': {'langs': {'en': {**EN, 'help': 'Support'}}},
     'enerbot-doll': {'langs': {'es': ES, 'en': EN, 'ja': JA}},
+    # English is its store record's primary language; Spanish (Mexico) is its second listing.
+    'pashari': {'langs': {'en': {**EN, 'help': 'Support'}, 'es': ES}},
     # An Android app, for Google Play; its listing's default language is Spanish (Latin America).
     'celular-listo': {'langs': {'es': ES, 'en': EN}},
     # Written by hand for this site from projects/headpain-ios: no drafts to import,

@@ -158,6 +158,36 @@
       ]
     },
     {
+      "id": "pashari",
+      "name": "Pashari",
+      "promise": "Un escáner que entiende lo que escaneas, sin salir de tu iPhone.",
+      "category": "life",
+      "platforms": ["iPhone"],
+      "traits": ["Sin cuenta", "Sin publicidad", "Sin suscripción"],
+      "status": "soon",
+      "store": null,
+      "web": null,
+      "os": "iOS 18",
+      "schema_category": "BusinessApplication",
+      "pages": {
+        "help": [{ "url": "https://apps.neorgon.com/pashari/", "lang": "en" }, { "url": "https://apps.neorgon.com/pashari/es/", "lang": "es" }],
+        "privacy": [{ "url": "https://apps.neorgon.com/pashari/privacy/", "lang": "en" }, { "url": "https://apps.neorgon.com/pashari/es/privacy/", "lang": "es" }]
+      },
+      "contact": "support@neorgon.org",
+      "hue": "#1f548f",
+      "ink": "#80b3ed",
+      "skin": "slate",
+      "icon": "assets/icons/pashari.webp",
+      "icon_png": "assets/icons/pashari.png",
+      "screenshots": [
+        { "src": "assets/shots/pashari/01-camera.webp", "alt": "La cámara de Pashari con una página delineada sobre el escritorio y el botón Listo", "caption": "Escanea varias páginas de corrido" },
+        { "src": "assets/shots/pashari/02-text.webp", "alt": "El texto leído de un manual en japonés, con Traducir", "caption": "Lee el texto, también en japonés" },
+        { "src": "assets/shots/pashari/03-translate.webp", "alt": "Un manual en japonés con su traducción al español puesta sobre la página", "caption": "La traducción, sobre la página" },
+        { "src": "assets/shots/pashari/04-redact.webp", "alt": "Una factura con el nombre del cliente cubierto en negro", "caption": "Oculta lo que no quieres compartir" },
+        { "src": "assets/shots/pashari/05-pdf-form.webp", "alt": "El formulario de un PDF rellenado en el iPhone", "caption": "Rellena formularios PDF" }
+      ]
+    },
+    {
       "id": "amigos",
       "name": "Amigos de Enerbot",
       "promise": "La comunidad Energon en tu bolsillo.",
