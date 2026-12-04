@@ -81,6 +81,7 @@ APPS = {
     'pashari': {'langs': {'en': {**EN, 'help': 'Support'}, 'es': ES}},
     # An Android app, for Google Play; its listing's default language is Spanish (Latin America).
     'celular-listo': {'langs': {'es': ES, 'en': EN}},
+    'cerquita': {'langs': {'es': ES, 'en': EN}},
     # Written by hand for this site from projects/headpain-ios: no drafts to import,
     # so only --rewrap reaches it, and it keeps its own head and kicker.
     'headpain': {'langs': {'en': {**EN, 'help': 'Support'}}, 'handwritten': True},

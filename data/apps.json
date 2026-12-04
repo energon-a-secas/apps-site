@@ -234,12 +234,41 @@
           { "url": "https://apps.neorgon.com/celular-listo/en/privacy/", "lang": "en" }
         ]
       },
-      "contact": "contact@neorgon.com",
+      "contact": "support@neorgon.org",
       "hue": "#0b6b63",
       "ink": "#7fd6cb",
       "skin": "jade",
       "icon": "assets/icons/celular-listo.webp",
       "icon_png": "assets/icons/celular-listo.png",
+      "screenshots": []
+    },
+    {
+      "id": "cerquita",
+      "name": "Cerquita",
+      "promise": "La familia a un toque, en una pantalla de inicio grande y simple.",
+      "category": "life",
+      "platforms": ["Android"],
+      "traits": ["Sin cuenta", "Sin conexión", "Sin publicidad"],
+      "status": "soon",
+      "web": null,
+      "os": "Android 10",
+      "schema_category": "UtilitiesApplication",
+      "pages": {
+        "help": [
+          { "url": "https://apps.neorgon.com/cerquita/", "lang": "es" },
+          { "url": "https://apps.neorgon.com/cerquita/en/", "lang": "en" }
+        ],
+        "privacy": [
+          { "url": "https://apps.neorgon.com/cerquita/privacy/", "lang": "es" },
+          { "url": "https://apps.neorgon.com/cerquita/en/privacy/", "lang": "en" }
+        ]
+      },
+      "contact": "support@neorgon.org",
+      "hue": "#1f5fad",
+      "ink": "#9cc0f0",
+      "skin": "slate",
+      "icon": "assets/icons/cerquita.webp",
+      "icon_png": "assets/icons/cerquita.png",
       "screenshots": []
     }
   ]
