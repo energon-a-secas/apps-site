@@ -48,7 +48,7 @@
     <div class="doc-head">
 <!-- draft:head -->
     <h1>Lo que guardas en Cerquita se queda en el teléfono.</h1>
-    <p class="kicker">Cerquita para Android · Política de privacidad · Vigente desde el 4 de diciembre de 2026</p>
+    <p class="kicker">Cerquita para Android · Política de privacidad · Vigente desde el 6 de diciembre de 2026</p>
     <p class="lead">Cerquita es una pantalla de inicio simple para el celular de una persona mayor: la hora en grande, la familia con foto, las apps del día y un botón de emergencia. Esta página dice qué lee, qué guarda y qué envía. En corto: no envía nada.</p>
 <!-- /draft:head -->
     </div>
@@ -65,13 +65,15 @@
         <li><strong>Un contacto, cuando la familia lo elige</strong> al agregar a una persona: su nombre, su número y su foto, si tiene.</li>
         <li><strong>Las entradas de llamada de WhatsApp de los contactos</strong>, solo si das el permiso de contactos, para que «Llamada de WhatsApp» y «Videollamada» abran la llamada de esa persona. Se buscan comparando los últimos 8 dígitos del número guardado en Cerquita. No se guarda ni se muestra ningún otro contacto.</li>
         <li><strong>El estado del teléfono</strong>, para la línea de estado y los avisos: Wi-Fi encendido y conectado o no, datos móviles encendidos o no, modo avión, modo de sonido (sonido, vibración o silencio), si el volumen de llamadas o el de música está muy bajo, si el brillo está muy bajo, y el nivel de batería.</li>
+        <li><strong>Los avisos de llamada perdida de la app de teléfono</strong>, solo si la familia activa «Llamadas perdidas en grande» en el acceso a notificaciones de Android. Cerquita mira únicamente los avisos de llamada perdida (quién llamó y a qué hora) para mostrarlos en grande en la pantalla de inicio, y los quita cuando se tocan. Ignora todas las demás notificaciones, no las guarda ni las envía. Con ese mismo acceso, Android le permite subir el timbre cuando el modo No molestar lo dejó en silencio. Se apaga en los ajustes de notificaciones del teléfono.</li>
+        <li><strong>Un archivo de configuración que abras con Cerquita</strong> desde WhatsApp, el correo o Archivos. Antes de cargarlo, Cerquita muestra lo que trae y, si el teléfono tiene código, lo pide.</li>
       </ul>
-      <p>Cerquita nunca lee mensajes, el historial de llamadas, fotos de la galería, la ubicación, contraseñas ni nada de lo que se escribe en otras apps.</p>
+      <p>Cerquita nunca lee mensajes, el historial de llamadas (abre el de la app de teléfono), fotos de la galería, la ubicación, contraseñas ni nada de lo que se escribe en otras apps.</p>
     </section>
 
     <section id="guarda" aria-labelledby="guarda-titulo">
       <h2 id="guarda-titulo">Qué guarda</h2>
-      <p>Solo en el teléfono: los botones de la pantalla de inicio (para cada persona, su nombre, su número y la foto que elegiste, reducida); <strong>Mis datos</strong>, con lo que la familia escriba ahí (nombre, documento, fecha de nacimiento, dirección, grupo sanguíneo, alergias, enfermedades, medicamentos, previsión, médico, notas y una foto); la nota de la pantalla de inicio; el contacto de emergencia; cómo se ve y cómo debe estar el teléfono (Wi-Fi, datos, sonido, volumen, brillo); y el código de la familia, guardado como un resumen cifrado (hash con sal), nunca tal cual.</p>
+      <p>Solo en el teléfono: los botones de la pantalla de inicio (para cada persona, su nombre, su número y la foto que elegiste, reducida); <strong>Mis datos</strong>, con lo que la familia escriba ahí (nombre, documento, fecha de nacimiento, dirección, grupo sanguíneo, alergias, enfermedades, medicamentos, previsión, médico, notas y una foto); la nota de la pantalla de inicio; el contacto de emergencia; cómo se ve y cómo debe estar el teléfono (Wi-Fi, datos, sonido, volumen, brillo); las tomas de pastillas del día y a qué hora se marcó cada una, por 8 días; y el código de la familia y el del cuidador, guardados como un resumen cifrado (hash con sal), nunca tal cual.</p>
       <p>Mis datos puede tener información de salud. Se muestra a quien tenga el teléfono en la mano, porque para eso existe: para que alguien que ayude en una emergencia la encuentre.</p>
     </section>
 
@@ -82,7 +84,7 @@
       <ul>
         <li><strong>Llamar, Mensaje, WhatsApp y Emergencia</strong> le pasan el número de esa persona a la app de teléfono, de mensajes o a WhatsApp.</li>
         <li><strong>Guardar en los contactos</strong> le pasa el nombre y el número a la app de contactos, que te los muestra antes de guardar.</li>
-        <li><strong>Guardar la configuración</strong> escribe en un archivo, en el lugar que elijas, todo lo que guarda Cerquita, fotos y Mis datos incluidos (el código de la familia no va). Ese archivo es tuyo: cuídalo como cuidarías esos datos en papel.</li>
+        <li><strong>Guardar la configuración</strong> escribe en un archivo, en el lugar que elijas, todo lo que guarda Cerquita, fotos y Mis datos incluidos (los códigos no van). «Enviar la copia» le pasa ese archivo a la app que elijas, por ejemplo WhatsApp. Ese archivo es tuyo: cuídalo como cuidarías esos datos en papel.</li>
         <li><strong>Información de emergencia del teléfono</strong> abre la pantalla del propio Android para llenarla allí; Cerquita no le pasa datos.</li>
         <li>Los demás botones (cámara, fotos, alarmas, linterna, ajustes, otras apps) abren esa app o pantalla sin datos.</li>
       </ul>
@@ -104,6 +106,7 @@
         <li><strong>Hacer llamadas (CALL_PHONE):</strong> para que «Llamar» llame de inmediato a la persona elegida. Sin él, se abre el teclado del teléfono con el número listo.</li>
         <li><strong>Contactos (READ_CONTACTS):</strong> opcional, para encontrar la llamada y la videollamada de WhatsApp de las personas de la pantalla. Sin él, WhatsApp abre el chat.</li>
         <li><strong>Estado del Wi-Fi y de la red (ACCESS_WIFI_STATE, ACCESS_NETWORK_STATE):</strong> para avisar si el Wi-Fi o los datos no están como la familia los dejó. No da acceso a internet.</li>
+        <li><strong>Acceso a notificaciones (opcional) y al modo No molestar (ACCESS_NOTIFICATION_POLICY):</strong> para mostrar las llamadas perdidas en grande y para que el aviso del timbre pueda salir de No molestar. La familia lo activa en los ajustes de Android; sin él, no se muestran llamadas perdidas.</li>
       </ul>
     </section>
 

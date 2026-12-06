@@ -48,7 +48,7 @@
     <div class="doc-head">
 <!-- draft:head -->
     <h1>What you keep in Cerquita stays on the phone.</h1>
-    <p class="kicker">Cerquita for Android · Privacy policy · In effect from 4 December 2026</p>
+    <p class="kicker">Cerquita for Android · Privacy policy · In effect from 6 December 2026</p>
     <p class="lead">Cerquita is a simple home screen for an older person's phone: a big clock, the family as photos, everyday apps and an emergency button. This page says what it reads, what it keeps and what it sends. In short: it sends nothing.</p>
 <!-- /draft:head -->
     </div>
@@ -65,13 +65,15 @@
         <li><strong>One contact, when the family picks it</strong> while adding a person: the name, the number and the photo, if there is one.</li>
         <li><strong>Contacts' WhatsApp call entries</strong>, only if you allow contacts access, so "WhatsApp call" and "Video call" start that person's call. They are matched on the last 8 digits of the number kept in Cerquita. No other contact is kept or shown.</li>
         <li><strong>The phone's state</strong>, for the status line and the warnings: Wi-Fi on and connected or not, mobile data on or not, airplane mode, the sound mode (ring, vibrate or silent), whether the call or media volume is very low, whether the brightness is very low, and the battery level.</li>
+        <li><strong>The phone app's missed-call notifications</strong>, only if the family turns on "Missed calls in big letters" in Android's notification access. Cerquita looks only at missed-call notifications (who called and when) to show them big on the home screen, and clears them when tapped. It ignores every other notification and neither keeps nor sends them. With the same access, Android lets it raise the ring when Do Not Disturb has silenced it. It is turned off in the phone's notification settings.</li>
+        <li><strong>A setup file you open with Cerquita</strong> from WhatsApp, mail or Files. Before loading it, Cerquita shows what it brings and, if the phone has a code, asks for it.</li>
       </ul>
-      <p>Cerquita never reads messages, the call history, gallery photos, location, passwords or anything typed in other apps.</p>
+      <p>Cerquita never reads messages, the call history (it opens the phone app's own), gallery photos, location, passwords or anything typed in other apps.</p>
     </section>
 
     <section id="keeps" aria-labelledby="keeps-title">
       <h2 id="keeps-title">What it keeps</h2>
-      <p>Only on the phone: the home screen buttons (for each person, the name, the number and the photo you chose, made smaller); <strong>My information</strong>, with whatever the family writes there (name, ID number, date of birth, address, blood type, allergies, conditions, medicines, health insurance, doctor, notes and a photo); the home screen note; the emergency contact; how the screen looks and how the phone should stay (Wi-Fi, data, sound, volume, brightness); and the family code, kept as a salted hash, never as typed.</p>
+      <p>Only on the phone: the home screen buttons (for each person, the name, the number and the photo you chose, made smaller); <strong>My information</strong>, with whatever the family writes there (name, ID number, date of birth, address, blood type, allergies, conditions, medicines, health insurance, doctor, notes and a photo); the home screen note; the emergency contact; how the screen looks and how the phone should stay (Wi-Fi, data, sound, volume, brightness); the day's pill doses and when each was ticked, for 8 days; and the family code and the caregiver code, kept as salted hashes, never as typed.</p>
       <p>My information can hold health details. It is shown to whoever holds the phone, because that is what it is for: so someone helping in an emergency can find it.</p>
     </section>
 
@@ -82,7 +84,7 @@
       <ul>
         <li><strong>Call, Message, WhatsApp and Emergency</strong> pass that person's number to the phone app, the messages app or WhatsApp.</li>
         <li><strong>Save to contacts</strong> passes the name and number to the contacts app, which shows them before saving.</li>
-        <li><strong>Save setup</strong> writes everything Cerquita keeps, photos and My information included (not the family code), to a file wherever you choose. That file is yours: look after it as you would the same details on paper.</li>
+        <li><strong>Save setup</strong> writes everything Cerquita keeps, photos and My information included (not the codes), to a file wherever you choose. "Send the copy" hands that file to the app you pick, such as WhatsApp. That file is yours: look after it as you would the same details on paper.</li>
         <li><strong>The phone's emergency information</strong> opens Android's own screen to fill it in there; Cerquita passes it no data.</li>
         <li>The other buttons (camera, photos, alarms, flashlight, settings, other apps) open that app or screen with no data.</li>
       </ul>
@@ -104,6 +106,7 @@
         <li><strong>Make phone calls (CALL_PHONE):</strong> so "Call" calls the chosen person at once. Without it, the phone's keypad opens with the number ready.</li>
         <li><strong>Contacts (READ_CONTACTS):</strong> optional, to find the WhatsApp call and video call of the people on the screen. Without it, WhatsApp opens the chat.</li>
         <li><strong>Wi-Fi and network state (ACCESS_WIFI_STATE, ACCESS_NETWORK_STATE):</strong> to warn when Wi-Fi or data are not as the family left them. It gives no internet access.</li>
+        <li><strong>Notification access (optional) and Do Not Disturb (ACCESS_NOTIFICATION_POLICY):</strong> to show missed calls big and to let the ring warning leave Do Not Disturb. The family turns it on in Android's settings; without it, no missed calls are shown.</li>
       </ul>
     </section>
 
